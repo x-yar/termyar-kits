@@ -1,0 +1,16 @@
+# Checks that every code kit installs and that its tests are collected (they fail until students fill the TODOs).
+name: kit-structure
+on: [push, pull_request]
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        kit: [A1, A2, A3, B1, C1, X4, X5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r kits/${{ matrix.kit }}/requirements.txt
+      - run: cd kits/${{ matrix.kit }} && pytest --collect-only -q
