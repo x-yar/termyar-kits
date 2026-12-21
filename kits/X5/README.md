@@ -140,6 +140,12 @@ FAILED tests/test_....py::test_... - NotImplementedError: TODO
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Built a Monte-Carlo BER simulator for BPSK/OOK over AWGN, matching theory within statistical confidence and deriving required test lengths.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس مخابرات، مهندس شبکه رادیویی
+- **کلیدواژه‌های رزومه و لینکدین:** `BER` · `AWGN` · `Modulation` · `Monte Carlo simulation`
+- **ابزار رایج در صنعت:** در صنعت MATLAB رایج است؛ همین شبیه‌سازی با Python و NumPy کاملاً معادل است.
+- **سؤال مصاحبه احتمالی:** منحنی BER شبیه‌سازی‌شده‌ات را چطور با فرمول تئوری مقایسه می‌کنی؟
+
 ## چالش اضافه
 کدگذاری تکرار ۳ بیتی اضافه کن و بهره کدگذاری را در BER برابر اندازه بگیر.
 

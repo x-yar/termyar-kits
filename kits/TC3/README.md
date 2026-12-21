@@ -85,6 +85,11 @@ BER را بر حسب خطای زمان نمونه‌برداری برای سه �
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Simulated raised-cosine/RRC pulse shaping and matched filtering, using eye diagrams to quantify ISI and timing-error sensitivity versus roll-off.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس لایه فیزیکی، مهندس تست مخابرات
+- **کلیدواژه‌های رزومه و لینکدین:** `Pulse shaping` · `Raised cosine` · `Matched filter` · `Eye diagram`
+- **سؤال مصاحبه احتمالی:** از نمودار چشم چه چیزهایی درباره کیفیت لینک می‌فهمی؟
+
 ## چالش اضافه
 یک اکولایزر ZF یا LMS سه‌ضریبی برای کانال RC پیاده کن.
 

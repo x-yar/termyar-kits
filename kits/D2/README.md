@@ -100,6 +100,12 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Characterized an RC network in LTspice and from measured step data, attributing an 8% time-constant discrepancy to capacitor tolerance and source impedance.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس تست و راه‌اندازی، طراح مدار
+- **کلیدواژه‌های رزومه و لینکدین:** `Curve fitting` · `LTspice` · `Oscilloscope measurement` · `Model validation`
+- **شاهد بازار:** راه‌اندازی و تست در ۲۳۱ آگهی الکترونیک راه‌تاکار (مهر ۱۴۰۵) در ۵۰٪ آگهی‌ها آمده است.
+- **سؤال مصاحبه احتمالی:** اگر ثابت زمانی اندازه‌گیری‌شده ۱۰٪ با محاسبه فرق کند، اول کجا را بررسی می‌کنی؟
+
 ## چالش اضافه
 همین روش را برای یک مدار RLC با میرایی کم تکرار کن و ζ و ωn را برازش کن.
 

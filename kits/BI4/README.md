@@ -104,6 +104,11 @@ README، ویدیوی دمو، گزارش و بخش «این وسیله پزشک
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Built an end-to-end non-medical heart-rate monitor (filtering, adaptive QRS detection, signal-quality gating) and validated it against motion-artifact scenarios.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس محصول پزشکی و پوشیدنی
+- **کلیدواژه‌های رزومه و لینکدین:** `End-to-end prototype` · `Microcontroller` · `Signal processing` · `Validation`
+- **سؤال مصاحبه احتمالی:** محدودیت‌های یک دستگاه غیرپزشکی را چطور به کاربر می‌گویی؟
+
 ## چالش اضافه
 شاخص کیفیت سیگنال (SQI) بساز و فقط ضربان‌های با کیفیت کافی را گزارش کن.
 

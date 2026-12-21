@@ -97,6 +97,13 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Produced a single-line diagram and short-circuit study for a small plant (400 kVA, uk=4%), selecting breaker ratings and verifying selective coordination.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس طراحی پست و توزیع، مهندس حفاظت
+- **کلیدواژه‌های رزومه و لینکدین:** `Single-line diagram` · `Short-circuit calculation` · `Protection` · `Breaker selection`
+- **شاهد بازار:** خواندن نقشه و EPLAN/AutoCAD در ۲۳۸ آگهی PLC راه‌تاکار (آبان ۱۴۰۵) در ۵۷٪ آگهی‌ها آمده است.
+- **ابزار رایج در صنعت:** ETAP و DIgSILENT PowerFactory نرم‌افزار رایج صنعت‌اند و pandapower جایگزین رایگان است؛ نقشه‌ها با AutoCAD Electrical یا EPLAN کشیده می‌شوند.
+- **سؤال مصاحبه احتمالی:** جریان اتصال کوتاه را چطور برای انتخاب ظرفیت قطع کلید به کار می‌بری؟
+
 ## چالش اضافه
 اثر یک ژنراتور اضطراری یا PV را روی جریان اتصال کوتاه بررسی کن.
 

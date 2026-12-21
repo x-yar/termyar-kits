@@ -92,6 +92,11 @@ FSPL، توان دریافتی و کف نویز را برای سه فرکانس 
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Performed RF link-budget analysis for a 500 m sensor network, comparing 433/868 MHz and 2.4 GHz with path-loss and fade-margin models to select a radio.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس برنامه‌ریزی شبکه رادیویی، مهندس IoT
+- **کلیدواژه‌های رزومه و لینکدین:** `Link budget` · `Path loss` · `LoRa / Zigbee` · `Fade margin`
+- **سؤال مصاحبه احتمالی:** حاشیه محوشدگی را چقدر می‌گذاری و چرا؟
+
 ## چالش اضافه
 یک آزمون میدانی RSSI با دو ماژول ارزان انجام بده و با مدل مقایسه کن.
 

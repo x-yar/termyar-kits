@@ -87,6 +87,12 @@ FFT را با محور فرکانس بر حسب هرتز و دامنه بر حس
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Built an FFT-based power-quality analyzer in Python, quantifying spectral-leakage error in THD and reducing it below 0.5 pp with synchronized windowing.
 
+## در بازار کار
+- **نقش‌های مرتبط:** کارشناس کیفیت توان، مهندس اندازه‌گیری
+- **کلیدواژه‌های رزومه و لینکدین:** `FFT` · `Windowing` · `THD` · `Power quality` · `Harmonic analysis`
+- **ابزار رایج در صنعت:** در صنعت همین تحلیل با پاورآنالایزرهایی مثل Fluke 435 انجام می‌شود؛ خروجی‌شان همین THD و طیف هارمونیک است.
+- **سؤال مصاحبه احتمالی:** چرا بدون پنجره‌گذاری قله‌های FFT پهن می‌شوند؟
+
 ## چالش اضافه
 با scipy.signal.welch چگالی طیفی توان نویز را تخمین بزن و از قله‌های هارمونیک جدا کن.
 

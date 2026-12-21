@@ -97,6 +97,11 @@ README، ویدیوی دمو و گزارش طراحی.
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Built an audio FSK modem with framing, preamble synchronization and CRC-16, characterizing packet error rate versus SNR over a real or simulated acoustic channel.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس سیستم‌های مخابراتی، توسعه‌دهنده Embedded
+- **کلیدواژه‌های رزومه و لینکدین:** `FSK` · `Framing` · `CRC` · `Python` · `End-to-end testing`
+- **سؤال مصاحبه احتمالی:** CRC چه خطاهایی را تشخیص می‌دهد و چه خطاهایی را نه؟
+
 ## چالش اضافه
 ARQ ساده (تأیید و ارسال مجدد) اضافه کن و گذردهی مؤثر را اندازه بگیر.
 

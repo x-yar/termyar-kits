@@ -104,6 +104,13 @@ ADC ده‌بیتی و نویز حسگر را اضافه کن و اثرشان ر
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Implemented a discrete PI controller with clamping and back-calculation anti-windup in C, analyzing sample-time and 10-bit ADC quantization effects.
 
+## در بازار کار
+- **نقش‌های مرتبط:** برنامه‌نویس PLC، مهندس کنترل دیجیتال و Embedded
+- **کلیدواژه‌های رزومه و لینکدین:** `Discrete PID` · `Anti-windup` · `Embedded C` · `PLC programming`
+- **شاهد بازار:** زیمنس در ۲۳۸ آگهی PLC راه‌تاکار (آبان ۱۴۰۵) در ۳۶٪ آگهی‌ها و HMI در ۳۴٪ آمده است.
+- **ابزار رایج در صنعت:** در صنعت همین PID روی PLC زیمنس با TIA Portal (بلوک PID_Compact) اجرا می‌شود؛ OpenPLC جایگزین رایگان برای تمرین است.
+- **سؤال مصاحبه احتمالی:** Windup چیست و در یک کوره صنعتی چه خطری دارد؟
+
 ## چالش اضافه
 کد را روی Arduino یا Wokwi با یک مدل حرارتی شبیه‌سازی‌شده روی همان برد (HIL ساده) اجرا کن.
 

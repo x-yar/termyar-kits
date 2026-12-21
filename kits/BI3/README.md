@@ -86,6 +86,11 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Implemented a Pan–Tompkins-style QRS detector with adaptive thresholds, evaluated on synthetic ECG across 3 noise levels (Se/PPV reported, 150 ms tolerance).
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس الگوریتم پزشکی
+- **کلیدواژه‌های رزومه و لینکدین:** `Pan-Tompkins` · `QRS detection` · `Sensitivity / PPV` · `Algorithm validation`
+- **سؤال مصاحبه احتمالی:** چرا دقت کلی (accuracy) معیار مناسبی برای تشخیص QRS نیست؟
+
 ## چالش اضافه
 داده واقعی یک پایگاه داده عمومی را (با رعایت مجوزش) به ارزیابی اضافه کن.
 

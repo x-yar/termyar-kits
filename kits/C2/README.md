@@ -93,6 +93,11 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Evaluated three LDO regulators against thermal and stability requirements; identified a junction-temperature risk and recommended a buck pre-regulator.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس قطعه و خرید فنی، طراح سخت‌افزار
+- **کلیدواژه‌های رزومه و لینکدین:** `Component selection` · `Datasheet analysis` · `Thermal calculation` · `LDO regulator`
+- **سؤال مصاحبه احتمالی:** چرا یک LDO با جریان کافی ممکن است باز هم داغ کند و خاموش شود؟
+
 ## چالش اضافه
 هزینه و بازده یک مبدل باک ماژولار را با گزینه خطی برای عمر ۵ ساله مقایسه کن.
 

@@ -92,6 +92,12 @@ PI را با تنظیم لامبدا: Kc = τ/(K(λ+θ)) و Ti = τ برای س�
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Tuned a PI controller via lambda/IMC rules for an FOPDT thermal process, verifying gain/phase margins and robustness to ±30% model uncertainty in python-control.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس کنترل، مهندس اتوماسیون
+- **کلیدواژه‌های رزومه و لینکدین:** `PI controller` · `Stability margins` · `Robustness` · `python-control`
+- **ابزار رایج در صنعت:** در صنعت MATLAB/Simulink رایج است؛ python-control همان مفاهیم را رایگان دارد.
+- **سؤال مصاحبه احتمالی:** حاشیه فاز ۴۵ درجه در پاسخ پله چه معنایی دارد؟
+
 ## چالش اضافه
 یک پیش‌جبران‌ساز اسمیت را برای تأخیر بزرگ امتحان کن و حساسیتش به خطای تأخیر را نشان بده.
 

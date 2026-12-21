@@ -97,6 +97,13 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Designed and verified a cold-storage alarm FSM with hysteresis and acknowledge logic in Logisim, achieving 100% state-transition test coverage.
 
+## در بازار کار
+- **نقش‌های مرتبط:** طراح دیجیتال (پایه FPGA)، برنامه‌نویس PLC
+- **کلیدواژه‌های رزومه و لینکدین:** `Finite state machine` · `Digital logic` · `Requirements` · `Test cases`
+- **شاهد بازار:** منطق ترتیبی پایه برنامه‌نویسی PLC است؛ PLC در ۲۳۱ آگهی الکترونیک راه‌تاکار (مهر ۱۴۰۵) در ۱۵٪ آگهی‌ها آمده است.
+- **ابزار رایج در صنعت:** همین ماشین حالت در PLC به زبان SFC یا Ladder نوشته می‌شود؛ OpenPLC Editor رایگان است.
+- **سؤال مصاحبه احتمالی:** چرا ماشین حالت به جای چند if تودرتو؟ حالت نامعتبر را چطور مدیریت می‌کنی؟
+
 ## چالش اضافه
 همین ماشین حالت را در Verilog بنویس و با یک testbench خودکار آزمون کن.
 

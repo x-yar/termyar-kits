@@ -91,6 +91,11 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Conducted an energy audit of a building, reconciling a bottom-up load inventory with 12 months of bills (<15% gap) and proposing three measures with payback analysis.
 
+## در بازار کار
+- **نقش‌های مرتبط:** ممیز انرژی، کارشناس مدیریت انرژی
+- **کلیدواژه‌های رزومه و لینکدین:** `Energy audit` · `Load analysis` · `Payback` · `Energy efficiency`
+- **سؤال مصاحبه احتمالی:** کدام پیشنهاد صرفه‌جویی را اول اجرا می‌کنی و چرا؟
+
 ## چالش اضافه
 یک اقدام را واقعاً اجرا و نتیجه را با برنامه M&V بسنج.
 

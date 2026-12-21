@@ -79,6 +79,11 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Presented a project as a 4-page IEEE-format paper, poster and demo video; rehearsed technical Q&A with peers.
 
+## در بازار کار
+- **نقش‌های مرتبط:** همه نقش‌های فنی
+- **کلیدواژه‌های رزومه و لینکدین:** `Presentation` · `Technical poster` · `Live demo` · `IEEE paper`
+- **سؤال مصاحبه احتمالی:** اگر داور بپرسد «چرا این روش؟» چه جواب می‌دهی؟
+
 ## چالش اضافه
 مقاله را به یک کنفرانس دانشجویی یا شاخه دانشجویی IEEE ارائه کن.
 

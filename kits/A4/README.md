@@ -86,6 +86,12 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Authored an IEEE-format technical report and reproducible GitHub repositories; incorporated peer-review feedback in a versioned release.
 
+## در بازار کار
+- **نقش‌های مرتبط:** همه نقش‌های فنی
+- **کلیدواژه‌های رزومه و لینکدین:** `Git` · `GitHub` · `Technical writing` · `Reproducible workflow`
+- **شاهد بازار:** زبان انگلیسی فنی در ۲۳۱ آگهی الکترونیک راه‌تاکار (مهر ۱۴۰۵) در ۴۶٪ آگهی‌ها آمده است.
+- **سؤال مصاحبه احتمالی:** اگر همکارت فردا مخزنت را اجرا کند، از کجا مطمئنی همان نتیجه را می‌گیرد؟
+
 ## چالش اضافه
 یک Jupyter Notebook تعاملی کنار گزارش بگذار که نمودارها را با پارامترهای دیگر هم بسازد.
 

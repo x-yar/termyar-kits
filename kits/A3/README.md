@@ -147,6 +147,11 @@ FAILED tests/test_....py::test_... - NotImplementedError: TODO
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Developed a tested Python signal-metrics library (RMS, crest factor, hysteretic zero-crossing) with 12+ unit tests and >90% coverage.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس تست نرم‌افزار، توسعه‌دهنده ابزار اندازه‌گیری
+- **کلیدواژه‌های رزومه و لینکدین:** `Python` · `pytest` · `Unit testing` · `Git`
+- **سؤال مصاحبه احتمالی:** برای یک تابع RMS چه آزمونی می‌نویسی که یک باگ واقعی را بگیرد؟
+
 ## چالش اضافه
 اجرای خودکار آزمون‌ها را با GitHub Actions روی هر push راه‌اندازی کن.
 

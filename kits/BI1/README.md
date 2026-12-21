@@ -94,6 +94,11 @@ INA با بهره کم، فیلتر بالاگذر، طبقه بهره دوم و
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Designed a biopotential front-end (INA, AC coupling, two-stage gain) in LTspice, analyzing CMRR vs. resistor tolerance and electrode DC offset limits.
 
+## در بازار کار
+- **نقش‌های مرتبط:** طراح سخت‌افزار تجهیزات پزشکی
+- **کلیدواژه‌های رزومه و لینکدین:** `Instrumentation amplifier` · `CMRR` · `Patient safety` · `Analog front-end`
+- **سؤال مصاحبه احتمالی:** CMRR پایین در ثبت ECG چه اثری دارد؟
+
 ## چالش اضافه
 درایو پای راست را در شبیه‌سازی اضافه کن و کاهش ولتاژ مشترک را اندازه بگیر.
 

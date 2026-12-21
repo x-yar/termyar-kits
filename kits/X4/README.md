@@ -140,6 +140,12 @@ FAILED tests/test_....py::test_... - NotImplementedError: TODO
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Simulated temperature control of a thermal chamber, comparing on-off, P and PI with anti-windup under door-opening disturbances.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس کنترل و اتوماسیون، کارشناس ابزار دقیق
+- **کلیدواژه‌های رزومه و لینکدین:** `On-off / PID control` · `Process simulation` · `Python`
+- **شاهد بازار:** اتوماسیون صنعتی بازار بزرگی است؛ در ۲۳۸ آگهی PLC راه‌تاکار (آبان ۱۴۰۵) نزدیک نیمی از آگهی‌ها از بخش تولید است.
+- **سؤال مصاحبه احتمالی:** چرا کنترل روشن-خاموش نوسان دارد و هیسترزیس چه کمکی می‌کند؟
+
 ## چالش اضافه
 تأخیر حسگر ۲۰ ثانیه‌ای اضافه کن و ببین کدام تنظیم ناپایدار می‌شود.
 

@@ -92,6 +92,11 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Designed and simulated a 5 V linear supply (bridge rectifier, filter capacitor selection for regulator headroom) in LTspice.
 
+## در بازار کار
+- **نقش‌های مرتبط:** طراح منبع تغذیه، مهندس الکترونیک
+- **کلیدواژه‌های رزومه و لینکدین:** `Linear regulator` · `Power dissipation` · `Ripple` · `LTspice`
+- **سؤال مصاحبه احتمالی:** توان تلفاتی 7805 با ورودی ۱۲ ولت و جریان ۵۰۰ میلی‌آمپر چقدر است و چه هیت‌سینکی لازم دارد؟
+
 ## چالش اضافه
 بازده کل منبع را حساب کن و با یک ماژول باک مقایسه کن.
 

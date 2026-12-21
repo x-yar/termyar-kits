@@ -103,6 +103,13 @@ README، ویدیوی دمو، نمودارهای داده واقعی و گزا�
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Built a closed-loop temperature controller (identification, PI tuning, anti-windup, sensor-fault handling) and validated it on setpoint, disturbance and fault scenarios.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس کنترل و اتوماسیون، مهندس راه‌اندازی
+- **کلیدواژه‌های رزومه و لینکدین:** `Closed-loop control` · `Hardware-in-the-loop` · `Arduino` · `Controller tuning`
+- **شاهد بازار:** راه‌اندازی در ۲۳۸ آگهی PLC راه‌تاکار (آبان ۱۴۰۵) در ۳۸٪ آگهی‌ها و SCADA/WinCC در ۲۰٪ آمده است.
+- **ابزار رایج در صنعت:** در کارخانه همین حلقه با PLC و HMI پیاده می‌شود (مثلاً Siemens S7 و WinCC)؛ برای تمرین رایگان OpenPLC و Node-RED/ScadaBR را امتحان کن.
+- **سؤال مصاحبه احتمالی:** وقتی پاسخ واقعی با شبیه‌سازی فرق دارد، اول چه کار می‌کنی؟
+
 ## چالش اضافه
 یک رابط وب یا سریال برای تغییر هدف و نمایش زنده داده اضافه کن.
 

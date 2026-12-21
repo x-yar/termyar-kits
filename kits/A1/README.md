@@ -145,6 +145,12 @@ FAILED tests/test_....py::test_... - NotImplementedError: TODO
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Reverse-engineered a smartwatch power budget from datasheets, modeling 4 operating modes and identifying sleep current as the dominant factor in battery life.
 
+## در بازار کار
+- **نقش‌های مرتبط:** کارشناس تست و عیب‌یابی سخت‌افزار، کارشناس فنی محصول
+- **کلیدواژه‌های رزومه و لینکدین:** `Datasheet reading` · `Power budget` · `Block diagram` · `Hardware teardown`
+- **شاهد بازار:** تست و راه‌اندازی برد در ۲۳۱ آگهی الکترونیک راه‌تاکار (مهر ۱۴۰۵) در ۵۰٪ آگهی‌ها خواسته شده؛ خواندن دیتاشیت پایه همین کار است.
+- **سؤال مصاحبه احتمالی:** مصرف باتری این دستگاه را چطور تخمین زدی و بزرگ‌ترین منبع خطای تخمینت چیست؟
+
 ## چالش اضافه
 اگر به دستگاه و مولتی‌متر دسترسی داری، جریان واقعی را با مقاومت شنت اندازه بگیر و با مدلت مقایسه کن.
 

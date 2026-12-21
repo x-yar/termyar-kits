@@ -85,6 +85,11 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Built a Python QPSK modem with Gray mapping and pilot-based phase recovery, matching theoretical BER over AWGN and quantifying pilot overhead.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس پردازش سیگنال مخابراتی، توسعه‌دهنده SDR
+- **کلیدواژه‌های رزومه و لینکدین:** `QPSK` · `Constellation` · `Phase recovery` · `DSP`
+- **سؤال مصاحبه احتمالی:** ابهام فاز ۹۰ درجه در QPSK را چطور حل می‌کنی؟
+
 ## چالش اضافه
 بازیابی فاز را با حلقه Costas به‌جای سمبل راهنما پیاده کن.
 

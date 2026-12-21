@@ -97,6 +97,12 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Identified a first-order-plus-dead-time model of a thermal process from noisy step data (two-point and least-squares), validated on held-out data.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس کنترل فرایند، کارشناس راه‌اندازی
+- **کلیدواژه‌های رزومه و لینکدین:** `System identification` · `FOPDT model` · `Curve fitting` · `Process control`
+- **ابزار رایج در صنعت:** تنظیم PID روی PLC و DCS در کارخانه‌ها معمولاً با همین مدل مرتبه اول با تأخیر شروع می‌شود.
+- **سؤال مصاحبه احتمالی:** تأخیر زمانی چه محدودیتی برای سرعت کنترل‌کننده ایجاد می‌کند؟
+
 ## چالش اضافه
 شناسایی را با ورودی PRBS به‌جای پله تکرار کن و دقت را مقایسه کن.
 

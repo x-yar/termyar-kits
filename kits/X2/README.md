@@ -87,6 +87,11 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Modeled building demand with EV and water-heater loads and reduced evening peak by ~40% through load scheduling under user constraints.
 
+## در بازار کار
+- **نقش‌های مرتبط:** کارشناس مدیریت انرژی، کارشناس بهره‌برداری
+- **کلیدواژه‌های رزومه و لینکدین:** `Load profile` · `Peak shaving` · `Energy management` · `Excel / Python`
+- **سؤال مصاحبه احتمالی:** پیک بار را بدون کم کردن مصرف کل چطور کاهش می‌دهی؟
+
 ## چالش اضافه
 یک باتری ۵ کیلووات‌ساعتی اضافه کن و ببین کاهش پیک چقدر بیشتر می‌شود.
 

@@ -149,6 +149,13 @@ FAILED tests/test_....py::test_... - NotImplementedError: TODO
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Designed a 0–24 V industrial input stage for a 3.3 V ADC using E24 parts, verified by worst-case and 1000-run Monte Carlo analysis (<1% loading error).
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس طراحی سخت‌افزار، مهندس ابزار دقیق صنعتی
+- **کلیدواژه‌های رزومه و لینکدین:** `Circuit analysis` · `LTspice` · `Worst-case analysis` · `Monte Carlo` · `ADC interface`
+- **شاهد بازار:** طراحی مدار در ۲۳۱ آگهی الکترونیک راه‌تاکار (مهر ۱۴۰۵) در ۴۹٪ آگهی‌ها آمده است.
+- **ابزار رایج در صنعت:** سیگنال ۰ تا ۲۴ ولت و ۴ تا ۲۰ میلی‌آمپر ورودی استاندارد کارت‌های PLC است.
+- **سؤال مصاحبه احتمالی:** مقاومت ورودی ADC چطور روی تقسیم‌کننده ولتاژ اثر می‌گذارد؟
+
 ## چالش اضافه
 یک تقویت‌کننده عملیاتی بافر با ورودی rail-to-rail اضافه کن و بهبود خطا را نشان بده.
 

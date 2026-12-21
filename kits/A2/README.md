@@ -142,6 +142,11 @@ FAILED tests/test_....py::test_... - NotImplementedError: TODO
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Built a reproducible Python pipeline that cleaned noisy temperature logs using median/MAD outlier detection, correctly flagging 3/3 injected sensor faults.
 
+## در بازار کار
+- **نقش‌های مرتبط:** تحلیلگر داده فنی، کارشناس تست و اندازه‌گیری
+- **کلیدواژه‌های رزومه و لینکدین:** `Python` · `NumPy` · `Data cleaning` · `Matplotlib`
+- **سؤال مصاحبه احتمالی:** داده پرت را چطور تشخیص می‌دهی و چرا حذف بی‌دلیلش می‌تواند نتیجه را خراب کند؟
+
 ## چالش اضافه
 فیلتر را علّی کن (فقط از داده گذشته) و تأخیر تشخیص عبور از آستانه را اندازه بگیر.
 

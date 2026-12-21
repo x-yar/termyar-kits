@@ -93,6 +93,12 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Analyzed and redesigned a 20 kHz MOSFET motor driver, cutting switching losses with a gate driver and suppressing inductive turn-off overshoot with a flyback diode and RC snubber.
 
+## در بازار کار
+- **نقش‌های مرتبط:** طراح الکترونیک قدرت، طراح درایور موتور
+- **کلیدواژه‌های رزومه و لینکدین:** `MOSFET switching` · `PWM` · `Gate drive` · `Snubber` · `Thermal design`
+- **شاهد بازار:** درایو و اینورتر در ۲۳۸ آگهی PLC راه‌تاکار (آبان ۱۴۰۵) در ۴۶٪ آگهی‌ها آمده است.
+- **سؤال مصاحبه احتمالی:** تلفات سوئیچینگ و هدایت را چطور جدا محاسبه می‌کنی؟
+
 ## چالش اضافه
 یک MOSFET سطح منطقی را جایگزین کن و طراحی بدون درایور را با طراحی با درایور از نظر هزینه و تلفات مقایسه کن.
 

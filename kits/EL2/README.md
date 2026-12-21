@@ -100,6 +100,11 @@ GBW لازم را تخمین بزن و با دو آپ‌امپ واقعی در L
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Designed a 4th-order Butterworth Sallen-Key anti-aliasing filter for a 12-bit, 10 kS/s ADC; validated op-amp GBW and 5% capacitor tolerance via LTspice Monte Carlo.
 
+## در بازار کار
+- **نقش‌های مرتبط:** طراح آنالوگ و مبدل داده
+- **کلیدواژه‌های رزومه و لینکدین:** `Active filter` · `Sallen-Key` · `Anti-aliasing` · `ADC front-end`
+- **سؤال مصاحبه احتمالی:** چرا فیلتر ضد مستعار باید قبل از ADC باشد، نه بعد از آن؟
+
 ## چالش اضافه
 فیلتر را روی برد بساز و پاسخ فرکانسی را با ژنراتور و اسیلوسکوپ اندازه بگیر.
 

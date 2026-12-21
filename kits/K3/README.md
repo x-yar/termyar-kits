@@ -80,6 +80,11 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Defined a capstone project with 8 testable requirements, a requirement-to-test traceability matrix and a 16-week risk-managed plan.
 
+## در بازار کار
+- **نقش‌های مرتبط:** همه نقش‌های فنی
+- **کلیدواژه‌های رزومه و لینکدین:** `Requirements engineering` · `Risk analysis` · `Test plan` · `Project planning`
+- **سؤال مصاحبه احتمالی:** یک الزام قابل آزمون با یک الزام مبهم چه فرقی دارد؟
+
 ## چالش اضافه
 یک نمونه اولیه یک‌هفته‌ای از پرریسک‌ترین بخش بساز تا ریسک را زود بسنجی.
 

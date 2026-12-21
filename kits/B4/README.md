@@ -103,6 +103,13 @@ Arduino Uno یا Nano، مدار NTC پروژه B1، LED، بازر ۵ ولتی�
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Integrated an NTC sensing chain, digital filtering and an alarm FSM with sensor-fault detection; validated against 6 predefined scenarios, reducing false alarms to zero.
 
+## در بازار کار
+- **نقش‌های مرتبط:** برنامه‌نویس میکروکنترلر (Embedded)، مهندس IoT
+- **کلیدواژه‌های رزومه و لینکدین:** `Arduino` · `Embedded C/C++` · `ADC` · `Digital filtering` · `Integration testing`
+- **شاهد بازار:** میکروکنترلر در ۲۳۱ آگهی الکترونیک راه‌تاکار (مهر ۱۴۰۵) در ۳۸٪ آگهی‌ها و C/C++ در ۲۳٪ آمده است.
+- **ابزار رایج در صنعت:** در صنعت STM32 با STM32CubeIDE رایج‌تر از Arduino است؛ بعد از این پروژه همین منطق را روی یک برد Nucleo یا Blue Pill پیاده کن.
+- **سؤال مصاحبه احتمالی:** فیلتر میانگین متحرک چقدر تأخیر به هشدار اضافه می‌کند و چطور آن را می‌سنجی؟
+
 ## چالش اضافه
 ثبت رخدادها با برچسب زمان را اضافه کن و یک ماه داده ساختگی را برای تحلیل عملکرد اجرا کن.
 

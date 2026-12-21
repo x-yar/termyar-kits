@@ -142,6 +142,11 @@ FAILED tests/test_....py::test_... - NotImplementedError: TODO
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Designed an NTC thermistor front-end and lookup-table linearization for a 12-bit ADC, meeting a ±0.5 °C error budget over 0–80 °C (worst-case analysis).
 
+## در بازار کار
+- **نقش‌های مرتبط:** کارشناس ابزار دقیق، مهندس طراحی سخت‌افزار
+- **کلیدواژه‌های رزومه و لینکدین:** `Sensor calibration` · `NTC thermistor` · `Error budget` · `Breadboard prototyping`
+- **سؤال مصاحبه احتمالی:** خطای خودگرمایی NTC از کجا می‌آید و چطور کمش می‌کنی؟
+
 ## چالش اضافه
 با Wokwi یا یک برد واقعی، مقدار ADC را بخوان و جدول را روی میکروکنترلر اجرا کن.
 

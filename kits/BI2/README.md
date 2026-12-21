@@ -86,6 +86,11 @@
 نمونه جمله رزومه (عدد را با نتیجه واقعی خودت عوض کن):
 > Designed and compared FIR and IIR ECG filters in SciPy, quantifying waveform distortion and real-time cost to select an embedded-ready implementation.
 
+## در بازار کار
+- **نقش‌های مرتبط:** مهندس پردازش سیگنال پزشکی
+- **کلیدواژه‌های رزومه و لینکدین:** `FIR / IIR filter design` · `scipy.signal` · `Phase response` · `ECG`
+- **سؤال مصاحبه احتمالی:** چرا در ECG فاز خطی مهم است؟
+
 ## چالش اضافه
 فیلتر انتخابی را با اعداد ثابت‌ممیز (Q15) پیاده کن و خطای کوانتیزاسیون را بسنج.
 
